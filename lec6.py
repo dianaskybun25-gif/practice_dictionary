@@ -11,3 +11,4 @@ if rectangle.get("area") == None:
     rectangle["area"] = rectangle["width"] * rectangle["height"]
 print(rectangle["area"])
 print(rectangle)
+
